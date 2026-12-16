@@ -1,0 +1,3 @@
+interface:
+  display_name: "Wifi Pcap Harvest"
+  short_description: "Capture nearby WiFi WPA handshakes and output crackable per-SSID hash files"
